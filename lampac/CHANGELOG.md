@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.93.0 (2026-12-07)
+
+- Update to upstream version (changelog: https://github.com/lampac-nextgen/lampac/releases/tag/1.93.0)
+
+
 ## 1.91.1 (2026-11-27)
 
 - Update to [Lampac 1.91.1](https://github.com/lampac-nextgen/lampac/releases/tag/1.91.1), including NinePeso and the fix for viewed marks across translations.
