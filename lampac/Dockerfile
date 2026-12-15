@@ -1,4 +1,4 @@
-ARG LAMPAC_VERSION=1.93.0
+ARG LAMPAC_VERSION=1.93.2
 FROM ghcr.io/lampac-nextgen/lampac:${LAMPAC_VERSION}
 
 USER root

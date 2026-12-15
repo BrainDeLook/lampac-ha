@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.93.2 (2026-12-15)
+
+- Update to upstream version (changelog: https://github.com/lampac-nextgen/lampac/releases/tag/1.93.2)
+
+
 ## 1.93.0 (2026-12-07)
 
 - Update to upstream version (changelog: https://github.com/lampac-nextgen/lampac/releases/tag/1.93.0)
